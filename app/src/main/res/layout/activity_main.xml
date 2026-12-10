@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="El Palantír de Orthanc"
+            android:textColor="#F1C40F"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/permiso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="El Palantir esperando la orden de vigilancia."
+            android:textColor="#BDC3C7"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/desvelar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#2980B9"
+            android:text="Desvelar el Palantír"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/ajuste"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#C0392B"
+            android:text="Abrir Ajustes del Sistema"
+            android:textColor="#FFFFFF"
+            android:visibility="gone" />
+
+        <!-- Panel de Vigilancia Arcana (oculto hasta dar permiso) -->
+        <LinearLayout
+            android:id="@+id/panelSensores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="#1C2833"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Vigilancia en Tiempo Real"
+                android:textColor="#5DADE2"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/inventario"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Hardware: 0 sensores"
+                android:textColor="#ECF0F1"
+                android:textSize="15sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="12dp"
+                android:background="#34495E" />
+
+            <!-- Acelerómetro -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Acelerómetro (Ejes X, Y, Z)"
+                android:textColor="#F1C40F"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/acelerometro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="X: 0.00 | Y: 0.00 | Z: 0.00 m/s²"
+                android:textColor="#ECF0F1"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/textoSacudida"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#27AE60"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Estabilidad normal (Módulo &lt;= 15 m/s²)"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="12dp"
+                android:background="#34495E" />
+
+            <!-- Proximidad -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sensor de Proximidad"
+                android:textColor="#F1C40F"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/proximidad"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Distancia: -- cm (Máx: -- cm)"
+                android:textColor="#ECF0F1"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/alertaProximidad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#27AE60"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Perímetro despejado"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
